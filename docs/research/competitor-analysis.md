@@ -1,0 +1,40 @@
+# Competitor analysis — India-first SME retail / finance OS
+
+**Research date:** 2026-12-19 · **Evidence standard:** vendor product/pricing pages first; no hands-on teardown or app-store review coding completed in this pass. Product claims below are vendor-stated, not independent verification. Confidence: **high** = first-party page states it; **medium** = current vendor site is incomplete or feature scope is broad; **low** = not directly validated.
+
+## Competitive landscape
+
+| Company/product | Target / job-to-be-done | Vendor-stated strengths | Commercial / deployment signal | Evidence status |
+|---|---|---|---|---|
+| **TallyPrime** | Established traders and SMEs; accounting-led books, inventory and compliance workflows; accountants familiar with voucher accounting. | Vendor advertises GST invoicing, return workflows, e-invoice/e-way bill, inventory and offline desktop use. | Silver single-PC subscription advertised from ₹750/month + GST; other rental/perpetual options exist. | High for own product claims/prices: [Tally GST product](https://tallysolutions.com/gst-software/app/); confirm quote, TSS and cloud services. |
+| **Zoho Books** | SMEs/services and firms seeking cloud books, invoicing, reconciliation and ecosystem integration. | Official plans list GST features, banking/reconciliation, reports, customer portal, inventory on paid tiers and increasing user limits. | Free plan plus subscription tiers; Standard listed ₹749/org/month annual billing, taxes extra. | High: [Zoho India pricing](https://www.zoho.com/in/books/pricing/). |
+| **Vyapar** | Owner-managed shops looking for mobile/desktop GST billing, invoices and stock. | Official retail page describes barcode billing, payments, inventory, GST reports and online/offline device workflows. | Official retail page lists Silver ₹3,799/year and Gold ₹4,099/year; checkout terms must be rechecked. | High for page display, not plan equivalence: [Vyapar retail page](https://vyaparapp.in/free/billing-software-for-retail-shop). |
+| **myBillBook** | Phone-first small business billing and inventory. | Vendor lists web/mobile, inventory, barcode tools; Pro Max adds POS, e-invoicing/e-way bills, recurring billing and additional users. | Plus ₹3,490/year; Pro ₹3,990/year; Pro Max from ₹570/month annual billing on current pricing page. | High for vendor display: [myBillBook pricing](https://mybillbook.in/pricing-plans). |
+| **BUSY** | Traders, distributors and MSMEs needing accounting, GST and heavier stock workflows. | Official site states accounting, GST, invoicing, inventory and GST reconciliation; feature availability depends on edition. | Site advertises plans starting ₹5,000/year; confirm whether 360-day term, GST, mobile/cloud and user entitlements apply to chosen plan. | High for broad product scope; medium for current comparable price: [BUSY official site](https://busy.in/). |
+| **Marg ERP** | Pharmacy, FMCG, distribution and retail where batch/expiry/scheme workflows matter. | Vendor highlights billing, inventory, GST, accounting, batch/expiry management, barcode, branch tools and sector-specific mobile apps. | Edition/licence/channel terms vary; public vendor page says final price can vary and customization extra. Obtain authorized quote. | High for feature claims; medium/low for comparable price: [Marg product](https://margcompusoft.com/) and [Retail software](https://margcompusoft.com/retail-software.html). |
+| **GoFrugal / RetailEasy** | Supermarkets, multi-counter and multi-store retailers with detailed retail operations. | Vendor KB describes POS, purchase, inventory, loyalty/offers, language/printing settings, ecommerce integration, audit reports and backup help. | Pricing page's public content has displayed maintenance/quote-led information; do not publish guessed price. | High for KB content: [RetailEasy vendor knowledge base](https://community.gofrugal.com/portal/en/kb/gofrugalretaileasy); pricing currently needs direct quote: [GoFrugal pricing](https://www.gofrugal.com/plans-pricing.html). |
+| **Ginesys** | Organized retail chains and apparel/omnichannel operations. | Official pages describe ERP/POS/OMS/WMS, offline-capable desktop POS, central inventory, promotions and retail analytics. | Pricing page lists ERP user ₹7,000/month (minimum 2) and POS user ₹3,500/month (minimum 2); modules/implementation/integrations may be additional; annual commitment stated. | High for published page values/terms: [Ginesys pricing](https://www.ginesys.in/pricing), [Retail ERP](https://www.ginesys.in/products/retail-erp). |
+| **Odoo** | Businesses wanting broad configurable ERP modules and implementation partner ecosystem. | Official pricing lists all-app plans and separately scoped hosting/custom development; POS, inventory and accounting are in app catalogue. | India price is region-specific; do not infer INR from US page. [Official pricing page](https://www.odoo.com/pricing) varies by country and plan. | High for global plan structure; India exact total needs region-specific checkout/quote. |
+| **Khatabook** | Digital ledger/credit tracking and merchant workflows, adjacent rather than directly equivalent to full inventory accounting ERP. | Not validated in this research pass. No product/pricing conclusion is asserted here. | Pricing, current product scope and merchant monetization need current first-party source verification. | Low / open research item. |
+
+## Strategic reading
+
+1. **Table stakes are saturated:** invoicing, GST fields, stock, customer balances, reports and invoice sharing are already widely promoted. Repeating feature names is not a defensible position.
+2. **Different commercial structures matter:** low annual retail billing plans, one-time/on-premise accounting licences, per-user SaaS and quote-led enterprise deployments cannot be compared on a single headline price. Compare 3-year total cost for the same store/users, support, integrations, taxes, data hosting and implementation.
+3. **Accountant familiarity is an adoption force:** migration/export and review workflows should be designed with local CAs rather than assuming an owner will replace professional books.
+4. **Deep vertical inventory is a moat for incumbents:** Marg and enterprise retail tools show why pharmacy/expiry, apparel attributes, batch traceability or high-volume chains would add material complexity. Do not enter those verticals without discovery and domain review.
+5. **Offline is not just a product bullet:** several desktop/POS systems position offline operation as business continuity. Our source repo has no reliable offline sales queue. Building it requires conflict/recovery guarantees.
+6. **Pricing transparency can differentiate only if credible:** show full cost by store, role, device and add-on. Avoid “₹X/month” teasers that conceal annual commitment, implementation, taxes or mandatory modules.
+7. **No competitor weakness is proven here:** usability, support, sync, reliability and migration gaps need structured hands-on tests and customer evidence. Avoid disparaging claims.
+
+## Research gaps / next actions
+
+- Obtain one demo/quote for each priority incumbent with a standard 2-user, 1-store retailer scenario; record feature, migration and support questions.
+- Conduct a 5-product task-based usability comparison for create sale, return, purchase, payment, stock check and CA export.
+- Code at least 200 recent reviews across Google Play/App Store and independent review sources by theme, date, verified buyer status and severity. Keep verbatim review text private if licensing/terms require; report counts/denominators and selection bias.
+- Verify Khatabook's present app/products and monetization from current first-party sources.
+- Check official GST/IRP partner status directly rather than relying on vendor marketing.
+
+## Source register
+
+Sources are accessed on 2026-12-19; a dated hyperlink is recorded for every row. Pricing can change. A vendor page is strong evidence of what the vendor advertises, not proof of a working feature or customer outcome.
