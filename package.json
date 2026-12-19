@@ -2,6 +2,7 @@
   "name": "business-finance-os",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "DAVAN TECHNOLOGIES Business Finance OS — AI-Powered Business Management Platform",
   "overrides": {
     "next": {
