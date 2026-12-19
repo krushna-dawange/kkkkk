@@ -7,6 +7,10 @@
 let pending: Promise<void> | null = null;
 
 export function ensureSeeded(): Promise<void> {
+  if (process.env.NEXT_PHASE === 'phase-production-build') {
+    return Promise.resolve();
+  }
+
   // Production accounts must be created by the registration/onboarding flow.
   // Demo identities use known credentials and must never be bootstrapped silently.
   if (process.env.NODE_ENV === 'production' && process.env.BFO_ENABLE_DEMO_SEED !== 'true') {
