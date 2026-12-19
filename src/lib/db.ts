@@ -6,9 +6,10 @@ import path from 'node:path';
  * SQLite data layer for local development and explicitly approved
  * single-instance deployments. It is not a multi-instance database adapter.
  */
+const isBuildPhase = process.env.NEXT_PHASE === 'phase-production-build';
+
 const isProductionRuntime =
-  process.env.NODE_ENV === 'production' &&
-  process.env.NEXT_PHASE !== 'phase-production-build';
+  process.env.NODE_ENV === 'production' && !isBuildPhase;
 
 if (isProductionRuntime) {
   if (!process.env.DATABASE_PATH?.trim()) {
@@ -21,16 +22,20 @@ if (isProductionRuntime) {
   }
 }
 
-const DB_FILE = path.resolve(
-  process.env.DATABASE_PATH || path.join(process.cwd(), 'data', 'bfo.sqlite'),
-);
+const DB_FILE = isBuildPhase
+  ? ':memory:'
+  : path.resolve(
+      process.env.DATABASE_PATH || path.join(process.cwd(), 'data', 'bfo.sqlite'),
+    );
 
 type Db = DatabaseSync;
 
 const g = globalThis as unknown as { __bfoDb?: Db };
 
 function init(): Db {
-  fs.mkdirSync(path.dirname(DB_FILE), { recursive: true });
+  if (DB_FILE !== ':memory:') {
+    fs.mkdirSync(path.dirname(DB_FILE), { recursive: true });
+  }
   const db = new DatabaseSync(DB_FILE);
   db.exec('PRAGMA journal_mode = WAL');
   db.exec('PRAGMA foreign_keys = ON');
